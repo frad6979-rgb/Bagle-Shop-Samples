@@ -1,0 +1,9 @@
+{
+  "name": "Gramercy Bagels",
+  "description": "A premium, high-fidelity mobile ordering experience for NYC's finest bagels, powered by Gemini AI.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
